@@ -1,0 +1,472 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\HttpRequest.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|solutionrelative:ReactorHttp_Cpp\\HttpRequest.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\HttpRequest.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|solutionrelative:ReactorHttp_Cpp\\HttpRequest.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\TcpServer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|solutionrelative:ReactorHttp_Cpp\\TcpServer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\TcpConnection.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|solutionrelative:ReactorHttp_Cpp\\TcpConnection.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\Buffer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|solutionrelative:ReactorHttp_Cpp\\Buffer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\EventLoop.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|solutionrelative:ReactorHttp_Cpp\\EventLoop.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\WorkerThread.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|solutionrelative:ReactorHttp_Cpp\\WorkerThread.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\WorkerThread.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|solutionrelative:ReactorHttp_Cpp\\WorkerThread.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\TcpConnection.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|solutionrelative:ReactorHttp_Cpp\\TcpConnection.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\ThreadPool.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|solutionrelative:ReactorHttp_Cpp\\ThreadPool.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\HttpResponse.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|solutionrelative:ReactorHttp_Cpp\\HttpResponse.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\Log.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|solutionrelative:ReactorHttp_Cpp\\Log.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\Channel.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|solutionrelative:ReactorHttp_Cpp\\Channel.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\Channel.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|solutionrelative:ReactorHttp_Cpp\\Channel.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\SelectDispatcher.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|solutionrelative:ReactorHttp_Cpp\\SelectDispatcher.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\EventLoop.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|solutionrelative:ReactorHttp_Cpp\\EventLoop.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\HttpResponse.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|solutionrelative:ReactorHttp_Cpp\\HttpResponse.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|solutionrelative:ReactorHttp_Cpp\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\ThreadPool.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|solutionrelative:ReactorHttp_Cpp\\ThreadPool.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\TcpServer.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|solutionrelative:ReactorHttp_Cpp\\TcpServer.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\EpollDispatcher.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|solutionrelative:ReactorHttp_Cpp\\EpollDispatcher.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\Dispatcher.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|solutionrelative:ReactorHttp_Cpp\\Dispatcher.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\PollDispatcher.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|solutionrelative:ReactorHttp_Cpp\\PollDispatcher.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\PollDispatcher.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|solutionrelative:ReactorHttp_Cpp\\PollDispatcher.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\Dispatcher.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|solutionrelative:ReactorHttp_Cpp\\Dispatcher.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\EpollDispatcher.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|solutionrelative:ReactorHttp_Cpp\\EpollDispatcher.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\Buffer.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8FE40CA4-ED65-4B91-8E3D-760A8EC219E6}|ReactorHttp_Cpp\\ReactorHttp_Cpp.vcxproj|solutionrelative:ReactorHttp_Cpp\\Buffer.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Log.h",
+              "DocumentMoniker": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\Log.h",
+              "RelativeDocumentMoniker": "ReactorHttp_Cpp\\Log.h",
+              "ToolTip": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\Log.h",
+              "RelativeToolTip": "ReactorHttp_Cpp\\Log.h",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-08-15T08:41:17.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TcpConnection.h",
+              "DocumentMoniker": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\TcpConnection.h",
+              "RelativeDocumentMoniker": "ReactorHttp_Cpp\\TcpConnection.h",
+              "ToolTip": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\TcpConnection.h",
+              "RelativeToolTip": "ReactorHttp_Cpp\\TcpConnection.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-08-14T01:54:52.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TcpConnection.cpp",
+              "DocumentMoniker": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\TcpConnection.cpp",
+              "RelativeDocumentMoniker": "ReactorHttp_Cpp\\TcpConnection.cpp",
+              "ToolTip": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\TcpConnection.cpp",
+              "RelativeToolTip": "ReactorHttp_Cpp\\TcpConnection.cpp",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAEYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-14T01:54:51.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "HttpResponse.h",
+              "DocumentMoniker": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\HttpResponse.h",
+              "RelativeDocumentMoniker": "ReactorHttp_Cpp\\HttpResponse.h",
+              "ToolTip": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\HttpResponse.h",
+              "RelativeToolTip": "ReactorHttp_Cpp\\HttpResponse.h",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACMAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-08-14T01:54:42.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HttpResponse.cpp",
+              "DocumentMoniker": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\HttpResponse.cpp",
+              "RelativeDocumentMoniker": "ReactorHttp_Cpp\\HttpResponse.cpp",
+              "ToolTip": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\HttpResponse.cpp",
+              "RelativeToolTip": "ReactorHttp_Cpp\\HttpResponse.cpp",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAACwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-14T01:54:42.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HttpRequest.h",
+              "DocumentMoniker": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\HttpRequest.h",
+              "RelativeDocumentMoniker": "ReactorHttp_Cpp\\HttpRequest.h",
+              "ToolTip": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\HttpRequest.h",
+              "RelativeToolTip": "ReactorHttp_Cpp\\HttpRequest.h",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAC4AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-08-14T01:54:41.473Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HttpRequest.cpp",
+              "DocumentMoniker": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\HttpRequest.cpp",
+              "RelativeDocumentMoniker": "ReactorHttp_Cpp\\HttpRequest.cpp",
+              "ToolTip": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\HttpRequest.cpp",
+              "RelativeToolTip": "ReactorHttp_Cpp\\HttpRequest.cpp",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAAAKUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-14T01:54:40.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Buffer.h",
+              "DocumentMoniker": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\Buffer.h",
+              "RelativeDocumentMoniker": "ReactorHttp_Cpp\\Buffer.h",
+              "ToolTip": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\Buffer.h",
+              "RelativeToolTip": "ReactorHttp_Cpp\\Buffer.h",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-08-14T01:54:24.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Buffer.cpp",
+              "DocumentMoniker": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\Buffer.cpp",
+              "RelativeDocumentMoniker": "ReactorHttp_Cpp\\Buffer.cpp",
+              "ToolTip": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\Buffer.cpp",
+              "RelativeToolTip": "ReactorHttp_Cpp\\Buffer.cpp",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAAAHoAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-14T01:54:24.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TcpServer.h",
+              "DocumentMoniker": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\TcpServer.h",
+              "RelativeDocumentMoniker": "ReactorHttp_Cpp\\TcpServer.h",
+              "ToolTip": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\TcpServer.h",
+              "RelativeToolTip": "ReactorHttp_Cpp\\TcpServer.h",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-08-14T03:09:13.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TcpServer.cpp",
+              "DocumentMoniker": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\TcpServer.cpp",
+              "RelativeDocumentMoniker": "ReactorHttp_Cpp\\TcpServer.cpp",
+              "ToolTip": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\TcpServer.cpp",
+              "RelativeToolTip": "ReactorHttp_Cpp\\TcpServer.cpp",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAEMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-14T03:09:11.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ThreadPool.h",
+              "DocumentMoniker": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\ThreadPool.h",
+              "RelativeDocumentMoniker": "ReactorHttp_Cpp\\ThreadPool.h",
+              "ToolTip": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\ThreadPool.h",
+              "RelativeToolTip": "ReactorHttp_Cpp\\ThreadPool.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-08-14T01:53:35.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ThreadPool.cpp",
+              "DocumentMoniker": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\ThreadPool.cpp",
+              "RelativeDocumentMoniker": "ReactorHttp_Cpp\\ThreadPool.cpp",
+              "ToolTip": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\ThreadPool.cpp",
+              "RelativeToolTip": "ReactorHttp_Cpp\\ThreadPool.cpp",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAEAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-14T01:53:34.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "WorkerThread.h",
+              "DocumentMoniker": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\WorkerThread.h",
+              "RelativeDocumentMoniker": "ReactorHttp_Cpp\\WorkerThread.h",
+              "ToolTip": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\WorkerThread.h",
+              "RelativeToolTip": "ReactorHttp_Cpp\\WorkerThread.h",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-08-14T01:54:12.471Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "WorkerThread.cpp",
+              "DocumentMoniker": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\WorkerThread.cpp",
+              "RelativeDocumentMoniker": "ReactorHttp_Cpp\\WorkerThread.cpp",
+              "ToolTip": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\WorkerThread.cpp",
+              "RelativeToolTip": "ReactorHttp_Cpp\\WorkerThread.cpp",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-14T01:54:11.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "EventLoop.h",
+              "DocumentMoniker": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\EventLoop.h",
+              "RelativeDocumentMoniker": "ReactorHttp_Cpp\\EventLoop.h",
+              "ToolTip": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\EventLoop.h",
+              "RelativeToolTip": "ReactorHttp_Cpp\\EventLoop.h",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACwAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-08-13T07:26:45.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EventLoop.cpp",
+              "DocumentMoniker": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\EventLoop.cpp",
+              "RelativeDocumentMoniker": "ReactorHttp_Cpp\\EventLoop.cpp",
+              "ToolTip": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\EventLoop.cpp",
+              "RelativeToolTip": "ReactorHttp_Cpp\\EventLoop.cpp",
+              "ViewState": "AgIAAMAAAAAAAAAAAAAAAAYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-13T07:26:44.26Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SelectDispatcher.cpp",
+              "DocumentMoniker": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\SelectDispatcher.cpp",
+              "RelativeDocumentMoniker": "ReactorHttp_Cpp\\SelectDispatcher.cpp",
+              "ToolTip": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\SelectDispatcher.cpp",
+              "RelativeToolTip": "ReactorHttp_Cpp\\SelectDispatcher.cpp",
+              "ViewState": "AgIAADEAAAAAAAAAAAAAADkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-13T06:24:50.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "PollDispatcher.h",
+              "DocumentMoniker": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\PollDispatcher.h",
+              "RelativeDocumentMoniker": "ReactorHttp_Cpp\\PollDispatcher.h",
+              "ToolTip": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\PollDispatcher.h",
+              "RelativeToolTip": "ReactorHttp_Cpp\\PollDispatcher.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-08-13T06:24:44.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "PollDispatcher.cpp",
+              "DocumentMoniker": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\PollDispatcher.cpp",
+              "RelativeDocumentMoniker": "ReactorHttp_Cpp\\PollDispatcher.cpp",
+              "ToolTip": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\PollDispatcher.cpp",
+              "RelativeToolTip": "ReactorHttp_Cpp\\PollDispatcher.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-13T06:24:20.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "EpollDispatcher.cpp",
+              "DocumentMoniker": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\EpollDispatcher.cpp",
+              "RelativeDocumentMoniker": "ReactorHttp_Cpp\\EpollDispatcher.cpp",
+              "ToolTip": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\EpollDispatcher.cpp",
+              "RelativeToolTip": "ReactorHttp_Cpp\\EpollDispatcher.cpp",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAmwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-13T02:59:15.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "EpollDispatcher.h",
+              "DocumentMoniker": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\EpollDispatcher.h",
+              "RelativeDocumentMoniker": "ReactorHttp_Cpp\\EpollDispatcher.h",
+              "ToolTip": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\EpollDispatcher.h",
+              "RelativeToolTip": "ReactorHttp_Cpp\\EpollDispatcher.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-08-13T02:59:35.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Dispatcher.cpp",
+              "DocumentMoniker": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\Dispatcher.cpp",
+              "RelativeDocumentMoniker": "ReactorHttp_Cpp\\Dispatcher.cpp",
+              "ToolTip": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\Dispatcher.cpp",
+              "RelativeToolTip": "ReactorHttp_Cpp\\Dispatcher.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-13T02:40:15.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Dispatcher.h",
+              "DocumentMoniker": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\Dispatcher.h",
+              "RelativeDocumentMoniker": "ReactorHttp_Cpp\\Dispatcher.h",
+              "ToolTip": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\Dispatcher.h",
+              "RelativeToolTip": "ReactorHttp_Cpp\\Dispatcher.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-08-13T07:36:10.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Channel.h",
+              "DocumentMoniker": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\Channel.h",
+              "RelativeDocumentMoniker": "ReactorHttp_Cpp\\Channel.h",
+              "ToolTip": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\Channel.h",
+              "RelativeToolTip": "ReactorHttp_Cpp\\Channel.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-08-13T02:03:17.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Channel.cpp",
+              "DocumentMoniker": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\Channel.cpp",
+              "RelativeDocumentMoniker": "ReactorHttp_Cpp\\Channel.cpp",
+              "ToolTip": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\Channel.cpp",
+              "RelativeToolTip": "ReactorHttp_Cpp\\Channel.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-13T02:03:15.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "main.cpp",
+              "DocumentMoniker": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\main.cpp",
+              "RelativeDocumentMoniker": "ReactorHttp_Cpp\\main.cpp",
+              "ToolTip": "D:\\QT\\project\\HTTP_Server\\ReactorHttp_Cpp\\ReactorHttp_Cpp\\main.cpp",
+              "RelativeToolTip": "ReactorHttp_Cpp\\main.cpp",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-13T01:43:18.691Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

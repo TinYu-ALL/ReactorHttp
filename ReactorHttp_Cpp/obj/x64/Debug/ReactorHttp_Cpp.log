@@ -1,0 +1,62 @@
+﻿  正在清理远程项目目录
+  正在验证源
+  正在将源远程复制到“192.168.88.128”
+  正在验证体系结构
+  正在验证体系结构
+  正在启动远程生成
+  正在编译源:
+  Buffer.cpp
+D:\QT\project\HTTP_Server\ReactorHttp_Cpp\ReactorHttp_Cpp\Buffer.cpp(71,26): warning : conversion from ‘size_t’ {aka ‘long unsigned int’} to ‘int’ may change value [-Wconversion]
+D:\QT\project\HTTP_Server\ReactorHttp_Cpp\ReactorHttp_Cpp\Buffer.cpp(71,26): warning :    71 |         int size = strlen(data);
+D:\QT\project\HTTP_Server\ReactorHttp_Cpp\ReactorHttp_Cpp\Buffer.cpp(71,26): warning :       |                    ~~~~~~^~~~~~
+D:\QT\project\HTTP_Server\ReactorHttp_Cpp\ReactorHttp_Cpp\Buffer.cpp(94,27): warning : conversion from ‘ssize_t’ {aka ‘long int’} to ‘int’ may change value [-Wconversion]
+D:\QT\project\HTTP_Server\ReactorHttp_Cpp\ReactorHttp_Cpp\Buffer.cpp(94,27): warning :    94 |         int result = readv(fd, io, 2);
+D:\QT\project\HTTP_Server\ReactorHttp_Cpp\ReactorHttp_Cpp\Buffer.cpp(94,27): warning :       |                      ~~~~~^~~~~~~~~~~
+D:\QT\project\HTTP_Server\ReactorHttp_Cpp\ReactorHttp_Cpp\Buffer.cpp(125,32): warning : conversion from ‘ssize_t’ {aka ‘long int’} to ‘int’ may change value [-Wconversion]
+D:\QT\project\HTTP_Server\ReactorHttp_Cpp\ReactorHttp_Cpp\Buffer.cpp(125,32): warning :   125 |                 int byte = send(socket, m_data + m_readPos, size, MSG_NOSIGNAL);
+D:\QT\project\HTTP_Server\ReactorHttp_Cpp\ReactorHttp_Cpp\Buffer.cpp(125,32): warning :       |                            ~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  Channel.cpp
+  Dispatcher.cpp
+  EpollDispatcher.cpp
+  EventLoop.cpp
+  HttpRequest.cpp
+D:\QT\project\HTTP_Server\ReactorHttp_Cpp\ReactorHttp_Cpp\HttpRequest.cpp(57,28): warning : conversion from ‘long int’ to ‘int’ may change value [-Wconversion]
+D:\QT\project\HTTP_Server\ReactorHttp_Cpp\ReactorHttp_Cpp\HttpRequest.cpp(57,28): warning :    57 |         int len = spacePos - start;
+D:\QT\project\HTTP_Server\ReactorHttp_Cpp\ReactorHttp_Cpp\HttpRequest.cpp(57,28): warning :       |                   ~~~~~~~~~^~~~~~~
+D:\QT\project\HTTP_Server\ReactorHttp_Cpp\ReactorHttp_Cpp\HttpRequest.cpp(67,28): warning : conversion from ‘long int’ to ‘int’ may change value [-Wconversion]
+D:\QT\project\HTTP_Server\ReactorHttp_Cpp\ReactorHttp_Cpp\HttpRequest.cpp(67,28): warning :    67 |         int lineSize = end - start;
+D:\QT\project\HTTP_Server\ReactorHttp_Cpp\ReactorHttp_Cpp\HttpRequest.cpp(67,28): warning :       |                        ~~~~^~~~~~~
+D:\QT\project\HTTP_Server\ReactorHttp_Cpp\ReactorHttp_Cpp\HttpRequest.cpp(101,34): warning : conversion from ‘long int’ to ‘int’ may change value [-Wconversion]
+D:\QT\project\HTTP_Server\ReactorHttp_Cpp\ReactorHttp_Cpp\HttpRequest.cpp(101,34): warning :   101 |                 int len = endPos - start;
+D:\QT\project\HTTP_Server\ReactorHttp_Cpp\ReactorHttp_Cpp\HttpRequest.cpp(101,34): warning :       |                           ~~~~~~~^~~~~~~
+D:\QT\project\HTTP_Server\ReactorHttp_Cpp\ReactorHttp_Cpp\HttpRequest.cpp(105,42): warning : conversion from ‘long int’ to ‘int’ may change value [-Wconversion]
+D:\QT\project\HTTP_Server\ReactorHttp_Cpp\ReactorHttp_Cpp\HttpRequest.cpp(105,42): warning :   105 |                         int keyLen = pos - start;
+D:\QT\project\HTTP_Server\ReactorHttp_Cpp\ReactorHttp_Cpp\HttpRequest.cpp(105,42): warning :       |                                      ~~~~^~~~~~~
+D:\QT\project\HTTP_Server\ReactorHttp_Cpp\ReactorHttp_Cpp\HttpRequest.cpp(106,53): warning : conversion from ‘long int’ to ‘int’ may change value [-Wconversion]
+D:\QT\project\HTTP_Server\ReactorHttp_Cpp\ReactorHttp_Cpp\HttpRequest.cpp(106,53): warning :   106 |                         int valueLen = endPos - pos - 2;
+D:\QT\project\HTTP_Server\ReactorHttp_Cpp\ReactorHttp_Cpp\HttpRequest.cpp(106,53): warning :       |                                        ~~~~~~~~~~~~~^~~
+D:\QT\project\HTTP_Server\ReactorHttp_Cpp\ReactorHttp_Cpp\HttpRequest.cpp(256,62): warning : conversion from ‘int’ to ‘char’ may change value [-Wconversion]
+D:\QT\project\HTTP_Server\ReactorHttp_Cpp\ReactorHttp_Cpp\HttpRequest.cpp(256,62): warning :   256 |                         str.append(1, hexToDec(from[1]) * 16 + hexToDec(from[2]));
+D:\QT\project\HTTP_Server\ReactorHttp_Cpp\ReactorHttp_Cpp\HttpRequest.cpp(256,62): warning :       |                                       ~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~
+D:\QT\project\HTTP_Server\ReactorHttp_Cpp\ReactorHttp_Cpp\HttpRequest.cpp(369,31): warning : conversion from ‘ssize_t’ {aka ‘long int’} to ‘int’ may change value [-Wconversion]
+D:\QT\project\HTTP_Server\ReactorHttp_Cpp\ReactorHttp_Cpp\HttpRequest.cpp(369,31): warning :   369 |                 int len = read(fd, buf, sizeof buf);
+D:\QT\project\HTTP_Server\ReactorHttp_Cpp\ReactorHttp_Cpp\HttpRequest.cpp(369,31): warning :       |                           ~~~~^~~~~~~~~~~~~~~~~~~~~
+  HttpResponse.cpp
+  main.cpp
+D:\QT\project\HTTP_Server\ReactorHttp_Cpp\ReactorHttp_Cpp\main.cpp(13,31): warning : conversion from ‘int’ to ‘short unsigned int’ may change value [-Wconversion]
+D:\QT\project\HTTP_Server\ReactorHttp_Cpp\ReactorHttp_Cpp\main.cpp(13,31): warning :    13 |     unsigned short port = atoi(argv[1]);
+D:\QT\project\HTTP_Server\ReactorHttp_Cpp\ReactorHttp_Cpp\main.cpp(13,31): warning :       |                           ~~~~^~~~~~~~~
+  PollDispatcher.cpp
+D:\QT\project\HTTP_Server\ReactorHttp_Cpp\ReactorHttp_Cpp\PollDispatcher.cpp(38,43): warning : conversion from ‘int’ to ‘short int’ may change value [-Wconversion]
+D:\QT\project\HTTP_Server\ReactorHttp_Cpp\ReactorHttp_Cpp\PollDispatcher.cpp(38,43): warning :    38 |                         m_fds[i].events = events;
+D:\QT\project\HTTP_Server\ReactorHttp_Cpp\ReactorHttp_Cpp\PollDispatcher.cpp(38,43): warning :       |                                           ^~~~~~
+D:\QT\project\HTTP_Server\ReactorHttp_Cpp\ReactorHttp_Cpp\PollDispatcher.cpp(90,43): warning : conversion from ‘int’ to ‘short int’ may change value [-Wconversion]
+D:\QT\project\HTTP_Server\ReactorHttp_Cpp\ReactorHttp_Cpp\PollDispatcher.cpp(90,43): warning :    90 |                         m_fds[i].events = events;
+D:\QT\project\HTTP_Server\ReactorHttp_Cpp\ReactorHttp_Cpp\PollDispatcher.cpp(90,43): warning :       |                                           ^~~~~~
+  SelectDispatcher.cpp
+  TcpConnection.cpp
+  TcpServer.cpp
+  ThreadPool.cpp
+  WorkerThread.cpp
+  正在链接对象
+  ReactorHttp_Cpp.vcxproj -> D:\QT\project\HTTP_Server\ReactorHttp_Cpp\ReactorHttp_Cpp\bin\x64\Debug\ReactorHttp_Cpp.out
